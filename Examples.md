@@ -28,4 +28,4 @@ Are you using freemind? Enter your sites here!
 * [arylo](http://arylo.github.io)
 * [xuzhenqi](http://xuzhenqi.github.com/)
 * [baoxiehao](http://baoxiehao.github.io/)
-* [译邻](http://strongme.github.io)
+* [LuMing](http://lu-ming.github.io/)
