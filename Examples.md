@@ -29,3 +29,4 @@ Are you using freemind? Enter your sites here!
 * [xuzhenqi](http://xuzhenqi.github.com/)
 * [baoxiehao](http://baoxiehao.github.io/)
 * [LuMing](http://lu-ming.github.io/)
+* [Sugite](http://sugite.github.io/)
