@@ -30,3 +30,4 @@ Are you using freemind? Enter your sites here!
 * [baoxiehao](http://baoxiehao.github.io/)
 * [LuMing](http://lu-ming.github.io/)
 * [Sugite](http://sugite.github.io/)
+* [Dedication](http://wattlebird.github.io)
