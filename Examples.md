@@ -2,9 +2,7 @@ Are you using freemind? Enter your sites here!
 
 * [HaHack](http://hahack.com)
 * [Shane A. Stillwell](http://www.shanestillwell.com/)
-* [Kevin](http://whoops.tk/)
 * [Alex's Site](http://zhilong.me/)
-* [iT2afL0rd](http://lsq.me/)
 * [Liyingjie](http://liyingjie.me/)
 * [自由之风的清吟](http://sunpingji.github.io/)
 * [scorpionstudio](http://blog.scorpionstudio.com/)
