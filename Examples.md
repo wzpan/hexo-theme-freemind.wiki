@@ -29,3 +29,4 @@ Are you using freemind? Enter your sites here!
 * [LuMing](http://lu-ming.github.io/)
 * [Sugite](http://sugite.github.io/)
 * [Dedication](http://wattlebird.github.io)
+* [LicheeTec](http://www.licheetec.com)
