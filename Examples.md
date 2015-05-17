@@ -1,6 +1,7 @@
 Are you using freemind? Enter your sites here!
 
 * [HaHack](http://hahack.com)
+* [Setsuna's Blog](http://www.isetsuna.com/)
 * [Shane A. Stillwell](http://www.shanestillwell.com/)
 * [Alex's Site](http://zhilong.me/)
 * [Liyingjie](http://liyingjie.me/)
