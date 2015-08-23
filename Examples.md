@@ -31,3 +31,4 @@ Are you using freemind? Enter your sites here!
 * [Sugite](http://sugite.github.io/)
 * [Dedication](http://wattlebird.github.io)
 * [LicheeTec](http://www.licheetec.com)
+* [Opus Mens](http://en.whzecomjm.com)
