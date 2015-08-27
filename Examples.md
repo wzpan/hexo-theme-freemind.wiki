@@ -32,3 +32,4 @@ Are you using freemind? Enter your sites here!
 * [Dedication](http://wattlebird.github.io)
 * [LicheeTec](http://www.licheetec.com)
 * [Opus Mens](http://en.whzecomjm.com)
+* [冰火炽浪](http://harite.org)
