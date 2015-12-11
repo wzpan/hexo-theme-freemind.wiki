@@ -33,3 +33,4 @@ Are you using freemind? Enter your sites here!
 * [LicheeTec](http://www.licheetec.com)
 * [Opus Mens](http://en.whzecomjm.com)
 * [冰火炽浪](http://harite.org)
+* [自由的心灵](http://liangdi.me)
