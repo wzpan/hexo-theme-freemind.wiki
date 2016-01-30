@@ -1,1 +1,0 @@
-User contributions are welcome.
