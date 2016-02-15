@@ -35,4 +35,5 @@ Are you using freemind? Enter your sites here!
 * [冰火炽浪](http://harite.org)
 * [自由的心灵](http://liangdi.me)
 * [PytLab](http://ipytlab.com)
-* [More on Github...)(https://github.com/search?utf8=%E2%9C%93&q=theme%3A+freemind+language%3Ayml&type=Code&ref=searchresults)
+
+[More on Github...](https://github.com/search?utf8=%E2%9C%93&q=theme%3A+freemind+language%3Ayml&type=Code&ref=searchresults)
