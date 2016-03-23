@@ -1,5 +1,6 @@
 Are you using freemind? Enter your sites here!
 
+* [尖叫吧XYZ](http://www.jianjiao8.xyz)
 * [HaHack](http://hahack.com)
 * [Setsuna's Blog](http://www.isetsuna.com/)
 * [Shane A. Stillwell](http://www.shanestillwell.com/)
