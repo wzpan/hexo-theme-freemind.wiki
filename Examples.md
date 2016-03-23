@@ -1,4 +1,4 @@
-Are you using freemind? Enter your sites here!
+Are you using freemind? Enter your sites to the **bottom** of this page!
 
 * [HaHack](http://hahack.com)
 * [Setsuna's Blog](http://www.isetsuna.com/)
