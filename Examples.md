@@ -1,6 +1,5 @@
 Are you using freemind? Enter your sites here!
 
-* [尖叫吧XYZ](http://www.jianjiao8.xyz)
 * [HaHack](http://hahack.com)
 * [Setsuna's Blog](http://www.isetsuna.com/)
 * [Shane A. Stillwell](http://www.shanestillwell.com/)
@@ -36,5 +35,6 @@ Are you using freemind? Enter your sites here!
 * [冰火炽浪](http://harite.org)
 * [自由的心灵](http://liangdi.me)
 * [PytLab](http://ipytlab.com)
+* [尖叫吧XYZ](http://www.jianjiao8.xyz)
 
 [More on Github...](https://github.com/search?utf8=%E2%9C%93&q=theme%3A+freemind+language%3Ayml&type=Code&ref=searchresults)
