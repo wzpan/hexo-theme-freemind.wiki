@@ -35,6 +35,6 @@ Are you using freemind? Append your sites to the *bottom* of this page!
 * [冰火炽浪](http://harite.org)
 * [自由的心灵](http://liangdi.me)
 * [PytLab](http://ipytlab.com)
-* [尖叫吧XYZ](http://www.jianjiao8.xyz)
+* [巨酷吧](http://www.juku8.com)
 
 [More on Github...](https://github.com/search?utf8=%E2%9C%93&q=theme%3A+freemind+language%3Ayml&type=Code&ref=searchresults)
