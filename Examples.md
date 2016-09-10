@@ -4,8 +4,6 @@ Are you using freemind? Append your sites to the *bottom* of this page!
 * [Setsuna's Blog](http://www.isetsuna.com/)
 * [Shane A. Stillwell](http://www.shanestillwell.com/)
 * [Alex's Site](http://zhilong.me/)
-* [Liyingjie](http://liyingjie.me/)
-* [自由之风的清吟](http://sunpingji.github.io/)
 * [scorpionstudio](http://blog.scorpionstudio.com/)
 * [无关风月](http://wenchao.info/)
 * [haharazer](http://haharazer.github.io/)
