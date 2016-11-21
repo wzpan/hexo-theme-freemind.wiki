@@ -35,5 +35,6 @@ Are you using freemind? Append your sites to the *bottom* of this page!
 * [PytLab](http://ipytlab.com)
 * [巨酷吧](http://www.juku8.com)
 * [Hard Code](https://en.abnerchou.me)
+* [Guoqing's Blog](https://wonderful60.github.io/)
 
 [More on Github...](https://github.com/search?utf8=%E2%9C%93&q=theme%3A+freemind+language%3Ayml&type=Code&ref=searchresults)
