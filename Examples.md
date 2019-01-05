@@ -27,7 +27,6 @@ Are you using freemind? Append your sites to the *bottom* of this page!
 * [baoxiehao](http://baoxiehao.github.io/)
 * [LuMing](http://lu-ming.github.io/)
 * [Sugite](http://sugite.github.io/)
-* [Dedication](http://wattlebird.github.io)
 * [LicheeTec](http://www.licheetec.com)
 * [Opus Mens](http://en.whzecomjm.com)
 * [冰火炽浪](http://harite.org)
